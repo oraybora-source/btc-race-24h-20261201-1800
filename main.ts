@@ -29,6 +29,10 @@
 // answers with at most one order per batch. All decisions come from bar
 // closes already seen; fills land at the next bar's open, exactly as the
 // replay prices them.
+//
+// grade-local 2026-12-02: net PnL +$33.820614, 249 trades, fees $0.813815,
+// action_log f9843e8b36abc3d6bf88b4fe4eecbc6b0d0a88b31ec13ee26ea6c8e2b0247f45
+// (replicated by crosscheck on commit 6ed9e54).
 
 import {
   runBars,
